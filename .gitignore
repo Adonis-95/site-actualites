@@ -1,0 +1,23 @@
+# Fichiers sensibles
+config.php
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Dossiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers de cache
+cache/
+tmp/
+
+# Sessions PHP
+sessions/
